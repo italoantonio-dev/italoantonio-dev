@@ -6,7 +6,7 @@
   <em>Estudante de ADS no IFTM • Patrocínio, MG 🇧🇷</em>
 </p>
 
-###
+---
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=java" height="60" alt="java logo"  />
@@ -34,27 +34,43 @@
   <img src="https://skillicons.dev/icons?i=vscode" height="60" alt="vscode logo"  />
 </div>
 
-###
+---
 
 <div align="center">
   <a href="https://www.linkedin.com/in/italo-ti" target="_blank">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
   </a>
+  <img width="5" />
   <a href="mailto:italo.ant.mg@gmail.com" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gmail logo"  />
   </a>
+  <img width="5" />
   <a href="https://github.com/italoantonio-dev" target="_blank">
     <img src="https://img.shields.io/static/v1?message=GitHub&logo=github&label=&color=181717&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="github logo"  />
   </a>
 </div>
 
-###
+---
+
+<h2 align="center">🟡 Contribuições</h2>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/italoantonio-dev/italoantonio-dev/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/italoantonio-dev/italoantonio-dev/output/pacman-contribution-graph.svg">
+    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/italoantonio-dev/italoantonio-dev/output/pacman-contribution-graph.svg">
+  </picture>
+</div>
+
+---
 
 <h2 align="center">🚀 Sobre mim</h2>
 
+<div align="center">
+
 ```text
 🏢  Trabalho como Analista de Suporte de TI e Sistemas (ERP) no Grupo Lidon
-🎓  Cursando Tecnólogo em ADS no IFTM (2025–2028)
+🎓  Cursando Tecnólogo em ADS no IFTM (2025–2027)
 🔧  Especialista em ERP Sankhya OM, SQL/PLSQL e automação de processos
 📊  Experiência com Power BI, iReport e dashboards gerenciais
 🔐  Certificado em Cybersecurity, Data Fundamentals e Network (IBM & Cisco)
@@ -62,7 +78,9 @@
 📍  Patrocínio – MG, Brasil
 ```
 
-###
+</div>
+
+---
 
 <h2 align="center">🛠️ Tecnologias & Ferramentas</h2>
 
@@ -82,7 +100,7 @@
 
 </div>
 
-###
+---
 
 <h2 align="center">📜 Certificações</h2>
 
@@ -105,29 +123,37 @@
 
 </div>
 
-###
+---
+
+<h2 align="center">📊 GitHub Stats</h2>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=italoantonio-dev&locale=pt_BR&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="streak graph"  />
-  <img src="https://github-profile-trophy.vercel.app?username=italoantonio-dev&theme=dracula&column=-1&row=1&margin-w=8&margin-h=8&no-bg=false&no-frame=false&order=4" height="150" alt="trophy graph"  />
+  <a href="https://github.com/italoantonio-dev">
+    <img src="https://streak-stats.demolab.com/?user=italoantonio-dev&locale=pt_BR&mode=daily&theme=dracula&hide_border=false&border_radius=5" height="150" alt="streak graph" />
+  </a>
 </div>
 
-###
+<br>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=italoantonio-dev&show_icons=true&theme=dracula&locale=pt-br" height="150" alt="stats graph" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=italoantonio-dev&layout=compact&theme=dracula&locale=pt-br" height="150" alt="languages graph" />
+  <a href="https://github.com/italoantonio-dev">
+    <img src="https://github-readme-stats.vercel.app/api?username=italoantonio-dev&show_icons=true&theme=dracula&locale=pt-br&hide_border=false" height="150" alt="stats graph" />
+  </a>
+  <img width="10" />
+  <a href="https://github.com/italoantonio-dev">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=italoantonio-dev&layout=compact&theme=dracula&locale=pt-br&hide_border=false" height="150" alt="languages graph" />
+  </a>
 </div>
 
-###
+<br>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/italoantonio-dev/portifolio/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/italoantonio-dev/portifolio/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/italoantonio-dev/portifolio/output/pacman-contribution-graph.svg">
-</picture>
+<div align="center">
+  <a href="https://github.com/italoantonio-dev">
+    <img src="https://github-profile-trophy.vercel.app/?username=italoantonio-dev&theme=dracula&column=-1&row=1&margin-w=8&margin-h=8&no-bg=false&no-frame=false" height="150" alt="trophy graph" />
+  </a>
+</div>
 
-###
+---
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=italoantonio-dev&style=flat-square&color=blueviolet" alt="Profile views" />
