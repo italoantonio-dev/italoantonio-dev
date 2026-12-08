@@ -1,34 +1,55 @@
 # Italo Antonio Costa Felisbino
 
-**Applied AI Engineering | Agentic AI, MCP, and LLM systems**
+**Applied AI Engineering · Agentic AI · MCP · LLM Systems**
 
-I work across enterprise systems, software integration, and automation, and am focusing my portfolio on applied AI engineering. My background includes ERP platforms, SQL, APIs, and translating business processes into practical technical solutions.
+I build and explore AI systems that connect agents, tools, data, and enterprise workflows. My professional background in ERP, SQL, system integration, and automation informs my approach to applied AI: explicit boundaries, reliable interfaces, and verifiable behavior.
 
-## Executable projects and demos
+[LinkedIn](https://www.linkedin.com/in/italo-ti/) · [GitHub](https://github.com/italoantonio-dev)
 
-- **[Agent Memory MCP](https://github.com/italoantonio-dev/agent-memory-mcp)** — A self-hostable MCP service exploring agent memory, scoped authorization, append-only versioning, and PostgreSQL row-level security.
-- **[ITAVEM First Agent](https://github.com/italoantonio-dev/itavem-first-agent-portfolio)** — A reproducible FastAPI and LangGraph prototype for a single-turn assistant workflow.
-- **[Enterprise ERP MCP](https://github.com/italoantonio-dev/enterprise-erp-mcp)** — A FastMCP demo using synthetic ERP data and approval-oriented proposals; it does not connect to a live ERP.
-- **[Email Intelligence MCP](https://github.com/italoantonio-dev/email-intelligence-mcp)** — An MCP demo with synthetic messages and a simulated provider; it does not access a real mailbox.
+## Selected AI engineering projects
 
-## Architecture references
+### Executable projects & demos
 
-- **[ITAVEM Multi-Agent Platform](https://github.com/italoantonio-dev/multi-agent-platform)** — Documentation-only architecture reference for multi-agent orchestration and service boundaries.
-- **[Self-Hosted AI Infrastructure](https://github.com/italoantonio-dev/self-hosted-ai-infrastructure)** — Documentation-only reference architecture with a generic Compose example; it is not a deployed environment.
+| Project | Engineering focus | Stack |
+| --- | --- | --- |
+| [Agent Memory MCP](https://github.com/italoantonio-dev/agent-memory-mcp) | Persistent agent memory, scoped authorization, append-only history, and learning governance | Python, FastMCP, PostgreSQL, Docker |
+| [Enterprise ERP MCP](https://github.com/italoantonio-dev/enterprise-erp-mcp) | Read-only ERP tools and human-reviewed change proposals using synthetic data | Python, FastMCP |
+| [ITAVEM First Agent](https://github.com/italoantonio-dev/itavem-first-agent-portfolio) | Single-turn LLM workflow with a separate model-provider interface | Python, LangGraph, FastAPI |
+| [Email Intelligence MCP](https://github.com/italoantonio-dev/email-intelligence-mcp) | Read-only inventory, search, retrieval, and rule-based classification of synthetic messages | Python, FastMCP |
 
-## Focus and tools
+### Architecture references
 
-Agentic AI · MCP · LLMs · Python · FastMCP · LangGraph · PostgreSQL · Docker · Linux · enterprise integration · SQL · REST APIs · automation
+| Project | Engineering focus |
+| --- | --- |
+| [ITAVEM Multi-Agent Platform](https://github.com/italoantonio-dev/multi-agent-platform) | Agent orchestration boundaries, MCP integration, memory, governance, and isolation |
+| [Self-Hosted AI Infrastructure](https://github.com/italoantonio-dev/self-hosted-ai-infrastructure) | Linux, Incus, Docker, Tailscale, PostgreSQL, and private service architecture |
+
+### Verification highlights
+
+- **34 passing tests** in Agent Memory MCP, with two opt-in integration tests skipped; GitHub Actions completed successfully.
+- **11 passing unit tests** and a local MCP smoke check reported for Enterprise ERP MCP.
+- **7 passing tests** reported for Email Intelligence MCP.
+
+The repositories are experimental implementations or architecture references, not production certifications. ERP and email demos use synthetic data; architecture references are documentation-only.
+
+## Technical focus
+
+| Area | Technologies and concepts |
+| --- | --- |
+| Applied AI | LLM systems, Agentic AI, LangGraph, MCP, FastMCP |
+| Software engineering | Python, FastAPI, REST APIs, Git, automated testing |
+| Data & integration | PostgreSQL, Oracle SQL, PL/SQL, enterprise systems |
+| Infrastructure | Linux, Docker, Incus, Tailscale |
+| Engineering practices | Access control, versioning, auditability, CI, process automation |
 
 ## Professional background
 
-My experience connects technology with business operations, including enterprise systems and ERP (Sankhya OM), Oracle SQL and PL/SQL, REST APIs, system integration, and process automation. My broader software background includes Java, Spring Boot, Power BI, and BPMN. I am also a co-founder of ZERITH.
+I work with enterprise systems and ERP (Sankhya OM), SQL, APIs, integrations, and business-process automation. My broader software background includes Java, Spring Boot, Power BI, and BPMN. I am also a co-founder of ZERITH.
 
-## Education
+**Education:** Systems Analysis and Development — Instituto Federal do Triângulo Mineiro (IFTM), in progress.
 
-**Systems Analysis and Development — IFTM**
+## Connect
 
-## Contact
+I am focusing my career on applied AI engineering, particularly agents, LLM integrations, and AI-enabled enterprise systems.
 
-- [LinkedIn](https://www.linkedin.com/in/italo-ti/)
-- [GitHub](https://github.com/italoantonio-dev)
+[Connect with me on LinkedIn](https://www.linkedin.com/in/italo-ti/).
