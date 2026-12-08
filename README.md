@@ -1,65 +1,27 @@
-# Ítalo Antonio Costa Felisbino
+# Italo Antonio Costa Felisbino
 
-### Tecnologia, sistemas empresariais e automação
+**Applied AI Engineering | Agentic AI, MCP, and LLM systems**
 
-**Analista de Sistemas | Especialista em ERP Sankhya OM | Java · Spring Boot · Oracle**
+I work across enterprise systems, software integration, and automation, and am focusing my portfolio on applied AI engineering. My background includes ERP platforms, SQL, APIs, and translating business processes into practical technical solutions.
 
-Estudante de Análise e Desenvolvimento de Sistemas no IFTM e cofundador da **ZERITH**.
+## Selected projects
 
----
+- **[Agent Memory MCP](https://github.com/italoantonio-dev/agent-memory-mcp)** — A self-hostable MCP service exploring agent memory, scoped authorization, append-only versioning, and PostgreSQL row-level security.
+- **[ITAVEM First Agent](https://github.com/italoantonio-dev/itavem-first-agent-)** — An applied AI project from the ITAVEM environment.
 
-## Sobre
+## Focus and tools
 
-Atuo na conexão entre tecnologia, processos de negócio, sistemas empresariais e desenvolvimento de software.
+Agentic AI · MCP · LLMs · Python · FastMCP · LangGraph · PostgreSQL · Docker · Linux · enterprise integration · SQL · REST APIs · automation
 
-Meu foco é transformar necessidades operacionais em soluções práticas: melhorar processos, integrar sistemas, estruturar dados e automatizar rotinas. Tenho experiência com ERP Sankhya OM e bancos Oracle, além de desenvolver projetos e aprofundar meus conhecimentos em engenharia de software.
+## Professional background
 
-- **ERP e processos:** Sankhya OM, regras de negócio, levantamento de requisitos e melhoria contínua.
-- **Dados:** Oracle SQL, PL/SQL, consultas e apoio à análise gerencial.
-- **Desenvolvimento:** Java, Spring Boot, APIs REST e fundamentos de C++.
-- **Integrações e automação:** integração entre sistemas, automação de rotinas e workflows.
-- **Gestão de tecnologia:** organização de demandas, análise de soluções e alinhamento entre tecnologia e operação.
-- **Empreendedorismo:** cofundador da ZERITH, iniciativa voltada a tecnologia e soluções para negócios.
+My experience connects technology with business operations, including enterprise systems and ERP (Sankhya OM), Oracle SQL and PL/SQL, REST APIs, system integration, and process automation. My broader software background includes Java, Spring Boot, Power BI, and BPMN. I am also a co-founder of ZERITH.
 
-## Direção profissional
+## Education
 
-Tenho interesse especial em construir soluções que conectem:
+**Systems Analysis and Development — IFTM**
 
-**ERP → Processos → Dados → Governança → Integrações → Automação → Inteligência**
+## Contact
 
-Acredito que tecnologia deve ir além de manter sistemas funcionando: deve ajudar a operação a trabalhar melhor e apoiar decisões mais consistentes.
-
-## Tecnologias e ferramentas
-
-| Área | Tecnologias e conhecimentos |
-|---|---|
-| ERP | Sankhya OM |
-| Banco de dados | Oracle SQL, PL/SQL |
-| Backend | Java, Spring Boot |
-| Desenvolvimento | C++, lógica de programação, estruturas de dados |
-| Integração | APIs REST, integração entre sistemas |
-| Dados e BI | Power BI, análise de dados |
-| Processos | BPMN, levantamento de requisitos, automação |
-| Ferramentas | Git, GitHub |
-
-## Projetos
-
-Mantenho projetos de estudo, desenvolvimento e experimentação em diferentes áreas da tecnologia. Estou organizando os repositórios para documentar melhor cada solução, seu contexto, tecnologias utilizadas e instruções de execução.
-
-[Explorar meus repositórios no GitHub](https://github.com/italoantonio-dev?tab=repositories)
-
-## Formação e aprendizado
-
-**Análise e Desenvolvimento de Sistemas — IFTM**
-
-Estudos e projetos atuais envolvem desenvolvimento Java, algoritmos, estruturas de dados, banco de dados, arquitetura de software, integrações e automação.
-
-## Contato
-
-- [LinkedIn](https://www.linkedin.com/in/italo-ti)
+- [LinkedIn](https://www.linkedin.com/in/italo-ti/)
 - [GitHub](https://github.com/italoantonio-dev)
-- [E-mail](mailto:italo.ant.mg@gmail.com)
-
----
-
-*Tecnologia, processos e dados trabalhando juntos para gerar resultados melhores.*
