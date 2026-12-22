@@ -23,6 +23,7 @@ I build and explore AI systems that connect agents, tools, data, and enterprise 
 | --- | --- |
 | [ITAVEM Multi-Agent Platform](https://github.com/italoantonio-dev/multi-agent-platform) | Agent orchestration boundaries, MCP integration, memory, governance, and isolation |
 | [Self-Hosted AI Infrastructure](https://github.com/italoantonio-dev/self-hosted-ai-infrastructure) | Linux, Incus, Docker, Tailscale, PostgreSQL, and private service architecture |
+| [ERP Case Studies](https://github.com/italoantonio-dev/estudos-caso-erp) | Generic, from-scratch ERP operation cases: due-date lock on bank slips (DDA), unified orders, risk-partner validation, reconciliation with history, inventory turnover matrix, outstanding-balance reporting — method and reasoning, no company data |
 
 ### Verification highlights
 
